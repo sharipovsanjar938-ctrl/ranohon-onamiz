@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090807">
+  <meta name="description" content="Onajonimga — cheksiz mehr, minnatdorlik va muhabbat bilan tayyorlangan kichik sovg‘a.">
+  <title>Onajonim ❤️ — Sizga atalgan mehr</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient--rose" aria-hidden="true"></div>
+  <div class="ambient ambient--gold" aria-hidden="true"></div>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="particle-field" id="particleField" aria-hidden="true"></div>
+  <div class="petal-field" id="petalField" aria-hidden="true"></div>
+
+  <section class="opening" id="opening" aria-label="Sovg‘a taqdimoti">
+    <div class="opening__halo" aria-hidden="true"></div>
+    <div class="opening__content">
+      <span class="opening__ornament" aria-hidden="true">✳</span>
+      <p class="eyebrow">YURAGIMDAN — SIZ UCHUN</p>
+      <h1>Ranohon onamiz uchun ❤️</h1>
+      <p class="opening__caption">Ba’zi tuyg‘ularni oddiy sovg‘aga sig‘dirib bo‘lmaydi.<br>Ammo yurakdan yozilgan so‘zlar — boshlanishi.</p>
+      <button class="button button--gold" id="openButton" type="button">
+        <span>Sovg‘ani ochish</span><span class="button__arrow" aria-hidden="true">↗</span>
+      </button>
+      <span class="opening__footnote">ONAJONIMGA, CHEKSIZ MEHR BILAN</span>
+    </div>
+    <span class="opening__corner opening__corner--tl" aria-hidden="true"></span>
+    <span class="opening__corner opening__corner--br" aria-hidden="true"></span>
+  </section>
+
+  <main class="site-shell" id="mainContent" aria-hidden="true" inert>
+    <nav class="topbar" aria-label="Asosiy navigatsiya">
+      <a class="brand" href="#hero" aria-label="Sahifa boshiga">
+        <span class="brand__mark" aria-hidden="true">✳</span>
+        <span>ONAJONIM</span>
+      </a>
+      <button class="music-button" id="musicButton" type="button" aria-pressed="false" aria-label="Mayin kuy tinglash">
+        <span class="music-button__icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="music-button__label">Mayin kuy</span>
+      </button>
+    </nav>
+
+    <section class="hero" id="hero">
+      <div class="hero__copy reveal">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> ENG GO‘ZAL NE’MATIMGA</p>
+        <h2>Onajonim <span class="hero__heart" aria-label="yurak">♥</span></h2>
+        <p class="hero__subtitle">Bu dunyoda menga berilgan eng go‘zal ne’mat — bu sizsiz...</p>
+        <a class="button button--gold hero__button" href="#letter">
+          <span>Siz uchun tayyorlangan sovg‘a</span><span class="button__arrow" aria-hidden="true">↘</span>
+        </a>
+        <p class="hero__note">Shoshilmang. Bu satrlar yuragimdan sizga.</p>
+      </div>
+      <div class="heart-art" aria-hidden="true">
+        <div class="heart-art__orbit heart-art__orbit--one"></div>
+        <div class="heart-art__orbit heart-art__orbit--two"></div>
+        <div class="heart-art__glow"></div>
+        <svg class="heart-art__shape" viewBox="0 0 220 205">
+          <defs>
+            <linearGradient id="heartGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff0ca"/>
+              <stop offset=".35" stop-color="#d8a85f"/>
+              <stop offset=".72" stop-color="#9d6239"/>
+              <stop offset="1" stop-color="#f2d5a0"/>
+            </linearGradient>
+            <linearGradient id="heartRose" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffd1d8"/>
+              <stop offset=".5" stop-color="#d97481"/>
+              <stop offset="1" stop-color="#813e54"/>
+            </linearGradient>
+          </defs>
+          <path class="heart-art__back" d="M110 190S18 138 18 67C18 27 66 8 98 37l12 12 12-12c32-29 80-10 80 30 0 71-92 123-92 123Z"/>
+          <path class="heart-art__front" d="M110 177S31 132 31 70c0-34 40-50 67-25l12 11 12-11c27-25 67-9 67 25 0 62-79 107-79 107Z"/>
+          <path class="heart-art__shine" d="M60 52c10-11 25-13 37-6"/>
+          <path class="heart-art__vein" d="M110 165S48 128 48 78c0-20 21-32 39-19l23 18 23-18c18-13 39-1 39 19 0 50-62 87-62 87Z"/>
+        </svg>
+        <span class="heart-art__spark heart-art__spark--a">✦</span>
+        <span class="heart-art__spark heart-art__spark--b">✧</span>
+        <span class="heart-art__spark heart-art__spark--c">✦</span>
+        <span class="heart-art__caption">ENG BEG‘UBOR MEHR</span>
+      </div>
+      <a class="scroll-cue" href="#letter"><span>YURAKDAN YOZILGAN</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <section class="letter section-pad" id="letter">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> AYTA OLMAGAN SO‘ZLARIM</p>
+        <h2>Sizga bir maktub...</h2>
+        <p class="section-heading__sub">Har bir so‘zi — yuragimning bir bo‘lagi.</p>
+      </div>
+      <article class="letter-card glass-panel reveal">
+        <span class="letter-card__number" aria-hidden="true">I</span>
+        <div class="letter-card__seal" aria-hidden="true">✳</div>
+        <p class="letter-card__salutation">Mehribon Onajonim,</p>
+        <div class="letter-copy" id="letterCopy">
+          <p class="letter-paragraph">Sizga bu so‘zlarni yozar ekanman, ko‘nglimda aytishga ulgurmagan minglab rahmatlarim uyg‘onadi. Men uchun qilgan har bir mehnatingiz, o‘zingizdan kechib bergan mehringiz va sezilmay qolgan fidoyiliklaringizni birma-bir sanab tugatolmayman. Hayot yo‘limdagi har bir yaxshi narsaning ortida sizning sabringiz, qo‘llab-quvvatlashingiz va ishonchingiz bor.</p>
+          <p class="letter-paragraph">Tunlaringizni bedor o‘tkazib, mening tinchligimni o‘ylaganingiz, holimni so‘zsiz anglaganingiz, duolaringizda meni asrab kelganingiz uchun rahmat. Eng og‘ir kunlarimda ham bag‘ringiz menga panoh, ovozingiz esa ko‘nglimga taskin bo‘ldi. Sizning mehringiz hech qachon evaz kutmadi — men esa bu bebaho ne’matning qadriga har kuni yanada ko‘proq yetyapman.</p>
+          <p class="letter-paragraph">Ba’zan bilib-bilmay ko‘nglingizni og‘ritgan, siz kutgan mehrni vaqtida ko‘rsata olmagan bo‘lsam, meni kechiring. Sizga aytmay qolgan shirin so‘zlarim, rahmatim va mehrim ko‘p. Iltimos, bilib qo‘ying: sukut saqlagan damlarimda ham sizni qalbimdan chuqur sevaman.</p>
+          <p class="letter-paragraph">Siz bilan faxrlantiradigan, duolaringizga munosib farzand bo‘lishga va’da beraman. Umringiz uzoq, taningiz sog‘, qalbingiz xotirjam bo‘lsin. Ko‘zlaringizdan quvonch arimasin, uyingizdan fayz, dilingizdan osoyishtalik ketmasin. Siz hali ko‘p yillar mehringiz bilan bizni siylab, baxtimizga sog‘-omon yuring.</p>
+        </div>
+        <p class="letter-card__closing">Sizni cheksiz sevuvchi farzandingizdan <span aria-hidden="true">♡</span></p>
+      </article>
+    </section>
+
+    <section class="treasure section-pad" id="treasure">
+      <div class="treasure__glow" aria-hidden="true"></div>
+      <div class="treasure__content reveal">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> BORLIG‘INGIZ UCHUN SHUKR</p>
+        <h2>Siz mening<br><em>eng katta boyligimsiz.</em></h2>
+        <p>Bu dunyoning hech bir gavhari sizning mehringizga teng kelmaydi. Qaerda bo‘lmayin, sizning duolaringiz yo‘limga nur, borlig‘ingiz esa qalbimga uy bo‘ladi.</p>
+        <div class="treasure__divider"><span>✦</span></div>
+        <span class="treasure__caption">SIZ BOR — DUNYOM BUTUN</span>
+      </div>
+    </section>
+
+    <section class="memories section-pad" id="memories">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> QALBIMDA MUHRLANGAN</p>
+        <h2>Mehringizdan qolgan<br><em>go‘zal izlar.</em></h2>
+        <p class="section-heading__sub">Bu kichik lavhalar — birga kechgan eng iliq xotiralaringiz uchun.</p>
+      </div>
+      <div class="memory-grid">
+        <figure class="memory-card memory-card--tall glass-panel reveal">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Ona va farzandning mehrga to‘la lahzasi" loading="lazy">
+          <figcaption><span>01 — BEG‘UBOR MEHR</span><strong>Bag‘ringizdagi dunyo</strong><small>Bu yerga o‘z oilaviy suratingizni qo‘shing</small></figcaption>
+        </figure>
+        <figure class="memory-card memory-card--wide glass-panel reveal">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Quyosh botishida oltin tusga kirgan sokin manzara" loading="lazy">
+          <figcaption><span>02 — SOKIN LAHZALAR</span><strong>Yonma-yon o‘tgan onlar</strong><small>Bu yerga o‘z oilaviy suratingizni qo‘shing</small></figcaption>
+        </figure>
+        <figure class="memory-card memory-card--wide glass-panel reveal">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Mayin ranglardagi bahor gullari" loading="lazy">
+          <figcaption><span>03 — MEHRINGIZDAN</span><strong>Ko‘nglimda ochilgan gullar</strong><small>Bu yerga o‘z oilaviy suratingizni qo‘shing</small></figcaption>
+        </figure>
+      </div>
+      <p class="memories__note reveal">Maslahat: suratlarni o‘z rasmlaringiz bilan almashtirish uchun <code>index.html</code> ichidagi rasm manzillarini yangilang.</p>
+    </section>
+
+    <section class="blessings section-pad" id="blessings">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span class="eyebrow__rule"></span> HAR KUNGI DUOYIM</p>
+        <h2>Sizga tilagim...</h2>
+        <p class="section-heading__sub">Yuragimdan chiqqan, hech qachon eskirmaydigan tilaklar.</p>
+      </div>
+      <div class="blessing-grid">
+        <article class="blessing-card glass-panel reveal"><span>01</span><div class="blessing-card__icon" aria-hidden="true">☼</div><h3>Uzoq umr</h3><p>Mehringizga to‘yib, yoningizda baxtli yashashimiz uchun umringiz uzoq bo‘lsin.</p></article>
+        <article class="blessing-card glass-panel reveal"><span>02</span><div class="blessing-card__icon" aria-hidden="true">♡</div><h3>Sihat-salomatlik</h3><p>Har tongingiz tetiklik, har kuningiz shifo va xotirjamlik olib kelsin.</p></article>
+        <article class="blessing-card glass-panel reveal"><span>03</span><div class="blessing-card__icon" aria-hidden="true">✧</div><h3>Ko‘ngil xotirjamligi</h3><p>Yuragingiz quvonchga to‘lsin, yuzingizdan kulgu, uyingizdan fayz arimasin.</p></article>
+      </div>
+    </section>
+
+    <footer class="finale section-pad" id="finale">
+      <div class="finale__heart" aria-hidden="true"><span>♥</span><i></i></div>
+      <p class="eyebrow"><span class="eyebrow__rule"></span> BUTUN BORLIG‘IM BILAN <span class="eyebrow__rule"></span></p>
+      <h2>Men sizni dunyodagi hamma narsadan ko‘proq yaxshi ko‘raman, <em>Onajonim!</em></h2>
+      <p class="finale__signature">Sizni doim duo qiluvchi farzandingizdan <span>♡</span></p>
+      <p class="finale__greeting reveal">Munisa, Qorovoyim va Sarvigul, yaxshimisizlar? ❤️</p>
+      <a class="back-to-top" href="#hero">Bosh sahifaga qaytish <span aria-hidden="true">↑</span></a>
+      <span class="footer-mark">ONA — DUNYODAGI ENG GO‘ZAL SO‘Z</span>
+      <div class="finale__dedication reveal">
+        <span class="dedication-petal dedication-petal--one" aria-hidden="true"></span>
+        <span class="dedication-petal dedication-petal--two" aria-hidden="true"></span>
+        <span class="dedication-petal dedication-petal--three" aria-hidden="true"></span>
+        <span class="dedication-petal dedication-petal--four" aria-hidden="true"></span>
+        <p>Mehr bilan, <span class="finale__dedication-name">Sanjar o'g'lingiz</span> <span class="finale__dedication-heart" aria-hidden="true">❤️</span></p>
+      </div>
+    </footer>
+  </main>
+  <p class="sr-only" id="musicStatus" role="status" aria-live="polite"></p>
+  <script src="script.js"></script>
+</body>
+</html>
